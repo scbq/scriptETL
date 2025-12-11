@@ -1,0 +1,102 @@
+[
+  {
+    "cliente": "Juan Perez",
+    "ciudad": "Santiago",
+    "pais": "Chile",
+    "producto": "Laptop Pro",
+    "categoria": "Tecnología",
+    "fecha": "2025-01-10",
+    "cantidad": 2,
+    "precio_unitario": 1200
+  },
+  {
+    "cliente": "Maria Lopez",
+    "ciudad": "Lima",
+    "pais": "Peru",
+    "producto": "Mouse Gamer",
+    "categoria": "Accesorios",
+    "fecha": "2025-01-11",
+    "cantidad": 1,
+    "precio_unitario": 25
+  },
+  {
+    "cliente": "Carlos Ruiz",
+    "ciudad": "Bogota",
+    "pais": "Colombia",
+    "producto": "Monitor 24\"",
+    "categoria": "Tecnología",
+    "fecha": "2025-01-12",
+    "cantidad": 1,
+    "precio_unitario": 300
+  },
+  {
+    "cliente": "Ana Silva",
+    "ciudad": "Santiago",
+    "pais": "Chile",
+    "producto": "Teclado Mecánico",
+    "categoria": "Accesorios",
+    "fecha": "2025-01-10",
+    "cantidad": 3,
+    "precio_unitario": 85
+  },
+  {
+    "cliente": "Pedro Gomez",
+    "ciudad": "Quito",
+    "pais": "Ecuador",
+    "producto": "Impresora Laser",
+    "categoria": "Tecnología",
+    "fecha": "2025-01-15",
+    "cantidad": 1,
+    "precio_unitario": 450
+  },
+  {
+    "cliente": "Lucia Rojas",
+    "ciudad": "Arequipa",
+    "pais": "Peru",
+    "producto": "Mouse Gamer",
+    "categoria": "Accesorios",
+    "fecha": "2025-01-15",
+    "cantidad": 2,
+    "precio_unitario": 25
+  },
+  {
+    "cliente": "Miguel Torres",
+    "ciudad": "Bogota",
+    "pais": "Colombia",
+    "producto": "Laptop Pro",
+    "categoria": "Tecnología",
+    "fecha": "2025-01-16",
+    "cantidad": 1,
+    "precio_unitario": 1200
+  },
+  {
+    "cliente": "Valeria Diaz",
+    "ciudad": "Valparaiso",
+    "pais": "Chile",
+    "producto": "Auriculares Pro",
+    "categoria": "Accesorios",
+    "fecha": "2025-01-17",
+    "cantidad": 2,
+    "precio_unitario": 60
+  },
+  {
+    "cliente": "José Martínez",
+    "ciudad": "Lima",
+    "pais": "Peru",
+    "producto": "Monitor 24\"",
+    "categoria": "Tecnología",
+    "fecha": "2025-01-18",
+    "cantidad": 1,
+    "precio_unitario": 300
+  },
+  {
+    "cliente": "Fernanda Soto",
+    "ciudad": "Santiago",
+    "pais": "Chile",
+    "producto": "Teclado Mecánico",
+    "categoria": "Accesorios",
+    "fecha": "2025-01-19",
+    "cantidad": 1,
+    "precio_unitario": 85
+  }
+]

@@ -1,0 +1,4 @@
+# Copiar y pegar en el Terminal
+
+
+pip install pandas mysql-connector-python tabulate

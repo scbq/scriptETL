@@ -1,0 +1,11 @@
+cliente,ciudad,pais,producto,categoria,fecha,cantidad,precio_unitario
+Juan Perez,Santiago,Chile,Laptop Pro,Tecnología,2025-01-10,2,1200
+Maria Lopez,Lima,Peru,Mouse Gamer,Accesorios,2025-01-11,1,25
+Carlos Ruiz,Bogota,Colombia,Monitor 24",Tecnología,2025-01-12,1,300
+Ana Silva,Santiago,Chile,Teclado Mecánico,Accesorios,2025-01-10,3,85
+Pedro Gomez,Quito,Ecuador,Impresora Laser,Tecnología,2025-01-15,1,450
+Lucia Rojas,Arequipa,Peru,Mouse Gamer,Accesorios,2025-01-15,2,25
+Miguel Torres,Bogota,Colombia,Laptop Pro,Tecnología,2025-01-16,1,1200
+Valeria Diaz,Valparaiso,Chile,Auriculares Pro,Accesorios,2025-01-17,2,60
+José Martínez,Lima,Peru,Monitor 24",Tecnología,2025-01-18,1,300
+Fernanda Soto,Santiago,Chile,Teclado Mecánico,Accesorios,2025-01-19,1,85
